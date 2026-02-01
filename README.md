@@ -1,5 +1,11 @@
 # Rate Limiter
 
+## Author
+
+**Noel Regis**
+- GitHub: [@noelregis718](https://github.com/noelregis718)
+- Email: noelregis718@gmail.com
+
 ```
 Time: 75 Minutes
 ```
